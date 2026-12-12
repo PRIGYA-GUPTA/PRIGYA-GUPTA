@@ -21,7 +21,11 @@ Here are some ideas to get you started:
 
 
 
-As a Front End Developer, I specialize in sculpting visually captivating user interfaces using the latest tools and technologies such as HTML5, CSS, JavaScript, ReactJs, Bootstrap, and Firebase. With a careful attention to design and a strong commitment to being creative, I create smooth digital experiences that charm and capture users' attention. Let's collaborate to craft extraordinary web applications that dazzle and delight on the front end!
+Hi! I'm a Frontend Engineer currently working at Flipkart as an Application Engineer II.
+
+I enjoy building scalable, responsive, and user-friendly web applications. My experience includes working with React.js, JavaScript, TypeScript, GraphQL, Redux, and Next.js.
+
+I'm passionate about solving engineering problems, writing maintainable code, improving application performance, and continuously learning new technologies.
 
 <!--
 ### Tools
